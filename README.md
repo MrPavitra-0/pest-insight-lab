@@ -1,18 +1,16 @@
-# Welcome to your Lovable project
-
 ## Project info
 
 **URL**: https://lovable.dev/projects/167ba36f-27eb-4d94-8db5-922a2415fbd6
 
 ## How can I edit this code?
 
-There are several ways of editing your application.
+There are several ways of editing this application.
 
 **Use Lovable**
 
 Simply visit the [Lovable Project](https://lovable.dev/projects/167ba36f-27eb-4d94-8db5-922a2415fbd6) and start prompting.
 
-Changes made via Lovable will be committed automatically to this repo.
+Changes made via Lovable will be committed automatically to your created repo.
 
 **Use your preferred IDE**
 
